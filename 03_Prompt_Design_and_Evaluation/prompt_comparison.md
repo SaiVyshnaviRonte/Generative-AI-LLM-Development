@@ -106,7 +106,7 @@ The following table will be updated after testing all ten examples.
 | 3 | Extracted name, age, occupation, company and skills | Extracted name, age and occupation in a table | Improved prompt followed the requested format, while basic prompt extracted additional information.|
 | 4 |  Extracted six technical skills in a numbered list |  Extracted six technical skills in bullet points |Both prompts produced correct results, but the improved prompt followed the requested format.  |
 | 5 | Correctly identified Positive sentiment |Correctly identified Positive sentiment, but reason was missing |Both prompts classified the review correctly, but the improved prompt did not fully follow the explanation requirement. |
-| 6 | Pending | Pending | Not evaluated |
+| 6 | Identified the email as Work |  Identified the email as Work with a clear reason |Both prompts classified the email correctly, but the improved prompt provided a clear reason as requested.  |
 | 7 | Pending | Pending | Not evaluated |
 | 8 | Pending | Pending | Not evaluated |
 | 9 | Pending | Pending | Not evaluated |
