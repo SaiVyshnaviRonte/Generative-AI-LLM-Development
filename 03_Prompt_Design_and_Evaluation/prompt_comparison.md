@@ -103,8 +103,8 @@ The following table will be updated after testing all ten examples.
 |---|---|---|---|
 | 1 | Correct paragraph summary  |  Five accurate bullet points| Improved prompt followed the requested format better. |
 | 2 | Correct short explanation|Correct three-sentence summary | Improved prompt followed the specified format and included the requested information. |
-| 3 | Pending | Pending | Not evaluated |
-| 4 | Pending | Pending | Not evaluated |
+| 3 | Extracted name, age, occupation, company and skills | Extracted name, age and occupation in a table | Improved prompt followed the requested format, while basic prompt extracted additional information.|
+| 4 |  Extracted six technical skills in a numbered list |  Extracted six technical skills in bullet points |Both prompts produced correct results, but the improved prompt followed the requested format.  |
 | 5 | Pending | Pending | Not evaluated |
 | 6 | Pending | Pending | Not evaluated |
 | 7 | Pending | Pending | Not evaluated |
