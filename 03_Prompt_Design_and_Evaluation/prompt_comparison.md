@@ -110,7 +110,7 @@ The following table will be updated after testing all ten examples.
 | 7 | Correctly explained Python and its uses| Provided a beginner-friendly definition and a practical calculator example | Both responses were correct, but the improved prompt provided a practical example as requested. |
 | 8 |Correctly explained cloud computing with benefits and examples|Explained cloud computing and provided two real-world applications  |  Both responses were correct, but the improved prompt followed the requested format and gave practical applications.  |
 | 9 | Wrote a simple and polite one-day leave request  | Wrote a more professional leave request with date placeholder and pending-work commitment, but missed the subject line  | Both responses were relevant, but the improved prompt produced a more detailed email while missing one requested element.|
-| 10 | Pending | Pending | Not evaluated |
+| 10 |Provided 10 useful study tips | Provided exactly five practical study tips in a numbered list| Both responses were relevant, but the improved prompt followed the requested number and format. |
 
 ## 5. Expected Learning Outcomes
 
