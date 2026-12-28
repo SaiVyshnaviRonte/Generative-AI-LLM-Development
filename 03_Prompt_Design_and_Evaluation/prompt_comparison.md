@@ -102,7 +102,7 @@ The following table will be updated after testing all ten examples.
 | Example | Basic Prompt | Improved Prompt | Observation |
 |---|---|---|---|
 | 1 | Correct paragraph summary  |  Five accurate bullet points| Improved prompt followed the requested format better. |
-| 2 | Pending | Pending | Not evaluated |
+| 2 | Correct short explanation|Correct three-sentence summary | Improved prompt followed the specified format and included the requested information. |
 | 3 | Pending | Pending | Not evaluated |
 | 4 | Pending | Pending | Not evaluated |
 | 5 | Pending | Pending | Not evaluated |
