@@ -1,76 +1,66 @@
-# Generative AI & LLM Development
+# AI Text Summarizer
 
-**Internship:** Skill Nexis  
-**Domain:** Generative AI & Large Language Models  
-**Internship** – Generative AI & Language Model Fundamentals  
-**Author:** Sai Vyshnavi Ronte
+## 1. Project Overview
 
-## About This Repository
+AI Text Summarizer is a Python-based application that automatically generates concise summaries from lengthy text using a pretrained AI model.
 
-This repository contains my Week 1 internship assignments and mini projects focused on Generative AI and Large Language Model (LLM) development.
+The project uses the DistilBART model from Hugging Face to understand and summarize input text.
 
-I am learning the fundamentals of Generative AI, Natural Language Processing, Transformers, and Prompt Engineering through practical implementations.
-
-## Topics Covered
-
-- Introduction to Generative AI
-- Large Language Models (GPT, Gemini, Claude)
-- NLP Fundamentals
-- Tokens, Embeddings and Context Windows
-- Tokenization Techniques
-- Transformer Architecture
-- Self-Attention and Multi-Head Attention
-- Prompt Engineering
-- Hallucinations and Inference
-
-## Assignments
-
-1. Generative AI Fundamentals
-2. 20 Optimized Prompts for Different Tasks
-3. Tokenizer Comparison – BPE, WordPiece and SentencePiece
-4. Prompt Template Library – 5 AI Personas
-5. Prompt Evaluation – 10 Examples
-6. LLM Reasoning Demonstration
-7. Prompting vs RAG vs Fine-Tuning
-
-## Mini Projects
-
-### 1. AI Text Summarizer
-- Accept text input.
-- Generate short summaries.
-- Support different summary lengths.
-- Handle empty and excessively long inputs.
-- Evaluate five examples for factual accuracy.
-
-### 2. AI Writing Assistant
-- Blog Writing
-- Email Drafting
-- Code Explanation
-- Social Media Content Generation
-- Temperature Controls
-- Output Formatting
-
-## Technologies Used
+## 2. Technologies Used
 
 - Python
 - Google Colab
-- Gemini API
-- NLP Libraries
-- Git and GitHub
+- Hugging Face Transformers
+- DistilBART
+- PyTorch
+- Pandas
 
-## Learning Outcomes
+## 3. AI Model Used
 
-- Understand Generative AI and LLM fundamentals.
-- Learn NLP and Transformer concepts.
-- Develop effective prompts.
-- Build practical AI applications using Python.
-- Understand and evaluate LLM-generated outputs.
+**Model Name:** sshleifer/distilbart-cnn-12-6
 
-## Project Status
+The project uses an existing pretrained summarization model. No additional model training is required.
 
-Work in Progress – Week 1 internship tasks.
+## 4. Features
 
----
+- Accepts text input from the user.
+- Generates short, medium and long summaries.
+- Handles empty input.
+- Handles excessively long input using token truncation.
+- Uses beam search for summary generation.
+- Evaluates generated summaries using five examples.
 
-**Author:** Sai Vyshnavi Ronte
-**GitHub:** (https://github.com/SaiVyshnaviRonte)
+## 5. Implementation
+
+The project uses the Hugging Face Transformers library to load the pretrained DistilBART model.
+
+The input text is tokenized and passed to the model. The model generates a summary, which is decoded and displayed to the user.
+
+## 6. Testing and Evaluation
+
+The summarizer was tested using five different topics:
+
+1. Artificial Intelligence
+2. Education
+3. Healthcare
+4. Environment
+5. Technology
+
+The generated summaries were manually evaluated based on:
+
+- Preservation of the main idea.
+- Factual consistency with the original text.
+- Relevance of the generated summary.
+
+## 7. Conclusion
+
+The AI Text Summarizer demonstrates how pretrained language models can be used to automatically summarize lengthy text.
+
+The project successfully generates summaries with different length settings and handles basic input validation.
+
+## 8. Future Improvements
+
+- Develop a simple web interface.
+- Support document uploads.
+- Improve summary quality.
+- Add more evaluation metrics.
